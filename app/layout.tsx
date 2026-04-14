@@ -12,8 +12,10 @@ export const metadata: Metadata = {
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
     <html lang="en" className={geist.className}>
-      <body className="min-h-screen bg-white text-gray-900">
-        <main className="max-w-2xl mx-auto px-6 py-16">{children}</main>
+      <body style={{ backgroundColor: "#0D0D0D", color: "#ffffff", minHeight: "100vh" }}>
+        <main style={{ maxWidth: 680, margin: "0 auto", padding: "64px 24px" }}>
+          {children}
+        </main>
       </body>
     </html>
   );

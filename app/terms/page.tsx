@@ -7,15 +7,15 @@ export const metadata: Metadata = {
 
 export default function Terms() {
   return (
-    <div className="prose prose-gray max-w-none">
-      <Link href="/" className="text-sm text-purple-600 hover:underline mb-8 block">
+    <div>
+      <Link href="/" style={{ color: "#F59E0B", fontSize: 13, textDecoration: "none", display: "block", marginBottom: 40 }}>
         ← Back
       </Link>
 
-      <h1 className="text-3xl font-bold mb-1">Terms of Service</h1>
-      <p className="text-gray-400 text-sm mb-10">Last updated: April 14, 2025</p>
+      <h1 style={{ fontSize: 32, fontWeight: 700, marginBottom: 4 }}>Terms of Service</h1>
+      <p style={{ color: "#666666", fontSize: 13, marginBottom: 40 }}>Last updated: April 14, 2025</p>
 
-      <p className="text-gray-700 mb-8">
+      <p style={{ color: "#aaaaaa", marginBottom: 40, lineHeight: 1.8 }}>
         By downloading or using Synthly, you agree to these Terms of Service. Please read them carefully.
       </p>
 
@@ -39,7 +39,7 @@ export default function Terms() {
         <ul>
           <li>Credits are required to generate voice audio. You receive 50 free credits upon registration.</li>
           <li>Additional credits can be purchased via Google Play as in-app purchases.</li>
-          <li><strong>All purchases are final and non-refundable</strong>, except where required by law or Google Play's refund policy.</li>
+          <li><strong style={{ color: "#ffffff" }}>All purchases are final and non-refundable</strong>, except where required by law or Google Play's refund policy.</li>
           <li>Credits have no cash value and cannot be transferred or withdrawn.</li>
           <li>We reserve the right to change credit pricing at any time.</li>
         </ul>
@@ -83,8 +83,8 @@ export default function Terms() {
 
       <Section title="9. Contact">
         <p>
-          For any questions about these terms, contact us at{" "}
-          <a href="mailto:support@synthly.app" className="text-purple-600 hover:underline">
+          For any questions, contact us at{" "}
+          <a href="mailto:support@synthly.app" style={{ color: "#F59E0B", textDecoration: "none" }}>
             support@synthly.app
           </a>
           .
@@ -96,9 +96,19 @@ export default function Terms() {
 
 function Section({ title, children }: { title: string; children: React.ReactNode }) {
   return (
-    <div className="mb-8">
-      <h2 className="text-lg font-semibold mb-3">{title}</h2>
-      <div className="text-gray-700 space-y-2 [&_ul]:list-disc [&_ul]:pl-5 [&_ul]:space-y-1">{children}</div>
+    <div style={{ marginBottom: 36 }}>
+      <h2 style={{ fontSize: 15, fontWeight: 600, marginBottom: 12, color: "#ffffff" }}>{title}</h2>
+      <div style={{
+        color: "#aaaaaa",
+        lineHeight: 1.8,
+        fontSize: 14,
+      }}>
+        {children}
+      </div>
+      <style>{`
+        ul { padding-left: 20px; margin-top: 8px; }
+        li { margin-bottom: 6px; }
+      `}</style>
     </div>
   );
 }
